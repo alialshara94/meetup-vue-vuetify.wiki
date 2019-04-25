@@ -1,3 +1,3 @@
 Welcome to the meetup-vue-vuetify wiki!
 
-![home page](https://imgur.com/PIHomnr)
+![]([img]https://i.imgur.com/PIHomnr.jpg[/img])
