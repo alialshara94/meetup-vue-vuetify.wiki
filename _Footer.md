@@ -1,1 +1,0 @@
-![meetup home](https://imgur.com/a/QRsPcSQ)
